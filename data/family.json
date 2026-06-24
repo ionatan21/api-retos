@@ -1,0 +1,10 @@
+[
+  {"category":"family","question":"Menciona una actividad que disfrutes hacer con tu familia y explica por que.","options":[],"correctAnswer":null,"points":15,"difficulty":"easy","type":"activity"},
+  {"category":"family","question":"Cuenta una forma sencilla de ayudar en casa esta semana.","options":[],"correctAnswer":null,"points":15,"difficulty":"easy","type":"activity"},
+  {"category":"family","question":"Describe una cualidad positiva de una persona de tu familia.","options":[],"correctAnswer":null,"points":15,"difficulty":"easy","type":"activity"},
+  {"category":"family","question":"Propone una cena o reunion familiar sin pantallas.","options":[],"correctAnswer":null,"points":15,"difficulty":"easy","type":"activity"},
+  {"category":"family","question":"Explica como resolverias con respeto un desacuerdo familiar pequeno.","options":[],"correctAnswer":null,"points":25,"difficulty":"intermediate","type":"activity"},
+  {"category":"family","question":"Crea un plan de tres pasos para repartir tareas del hogar de forma justa.","options":[],"correctAnswer":null,"points":25,"difficulty":"intermediate","type":"activity"},
+  {"category":"family","question":"Entrevista a un familiar sobre una tradicion y resume lo aprendido.","options":[],"correctAnswer":null,"points":25,"difficulty":"intermediate","type":"activity"},
+  {"category":"family","question":"Propone una meta familiar para el mes y como podrian medirla.","options":[],"correctAnswer":null,"points":25,"difficulty":"intermediate","type":"activity"}
+]

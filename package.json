@@ -1,0 +1,23 @@
+{
+  "name": "api-retos-familiares",
+  "version": "1.0.0",
+  "private": true,
+  "description": "API serverless para consultar preguntas y retos academicos por categoria y dificultad.",
+  "scripts": {
+    "dev": "vercel dev",
+    "validate": "node scripts/validate-data.js",
+    "build": "npm run validate"
+  },
+  "keywords": [
+    "vercel",
+    "serverless",
+    "trivia",
+    "retos"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "devDependencies": {
+    "vercel": "^44.0.0"
+  }
+}
