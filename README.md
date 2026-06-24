@@ -9,6 +9,7 @@ API serverless para consultar preguntas y actividades por categoria y dificultad
 - `api/memory.js`: genera un reto de memoria automaticamente.
 - `api/health.js`: endpoint simple para verificar que la API responde.
 - `data/*.json`: banco de datos separado por categoria.
+- `public/index.html`: pagina minima para que Vercel tenga una salida estatica.
 
 ## Endpoints
 
