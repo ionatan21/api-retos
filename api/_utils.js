@@ -7,7 +7,8 @@ const QUESTION_FILES = [
   "general-culture.json",
   "reading.json",
   "creativity.json",
-  "family.json"
+  "family.json",
+  "memory.json"
 ];
 
 function readJson(fileName) {
